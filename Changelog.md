@@ -5,6 +5,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ---
 
+## [7.1.0] – 2026-11-07
+
+### Added
+- **Form or stance rules:** colour any bar by your druid form, warrior stance, rogue stealth, Shadowform or paladin aura, or by being in none. Either Moonkin Form counts.
+- **Role packs:** Tank, Healer and Damage at the top of the ready-made rule list add a role's rules in one go, switched off, leaving out the ones you have.
+- **New ready-made rules:** Holding aggro (tanking) and I have aggro (not tanking).
+
+---
+
 ## [7.0.0] – 2026-10-13
 
 **AzUI Color Picker is now ABCS – Advanced Bar Coloring System.** Your settings, profiles and share strings carry over; `/ahui` still works next to the new `/abcs`.

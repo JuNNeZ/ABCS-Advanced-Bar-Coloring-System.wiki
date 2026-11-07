@@ -25,6 +25,16 @@ Click **When** on a row to turn it into **When not**.
 
 The first two are in the ready-made list. Midnight hides threat and casting from addons in some content; a rule on them then waits rather than guess.
 
+### Role packs
+
+At the top of the **Add a ready-made rule…** list are three packs. Each one adds several rules at once, switched off, and leaves out the rules you already have. Each threat rule includes your role, so you can add the packs for two roles and switch spec without one pack getting in the way of the other.
+
+| Pack | Rules, in order |
+|------|-----------------|
+| **Tank** | A tank losing aggro (red Pulse, alarm) · Holding aggro (steel blue) · Bloodlust and the like |
+| **Healer** | I have aggro, not tanking (red Pulse, boss whisper) · About to pull aggro · Bloodlust and the like · Healing a raid |
+| **Damage** | I have aggro, not tanking · About to pull aggro · Bloodlust and the like |
+
 ## Sounds
 
 The speaker on a rule's row picks a sound the rule plays when it starts showing: raid warning, ready check, alarm clock, boss whisper, whisper, friend online or quest complete. It plays on the Master channel, so you hear it with sound effects off. Picking a sound plays it once, and **Try** plays it too.
@@ -40,6 +50,18 @@ The speaker on a rule's row picks a sound the rule plays when it starts showing:
 | **Delves** | In a delve | amber, Breathe | Health bar |
 
 Press **+** on a row to add the second condition ("and").
+
+## Forms and stances
+
+| Rule | When | Show | On |
+|------|------|------|----|
+| **Bear Form** | Form or stance: Bear Form | brown, None | Health bar and Power bar (two rules) |
+| **Cat Form** | Form or stance: Cat Form | yellow, None | Power bar |
+| **Defensive Stance** | Form or stance: Defensive Stance | steel blue, None | Health bar |
+| **Caster form** | Form or stance: No form or stance **and** Role: Healer | green, Breathe | Health bar |
+| **Shadowform** | Form or stance: Shadowform | purple, Breathe | Every bar |
+
+The list shows what is on your stance bar: a druid's forms, a warrior's stances, a rogue's stealth, a priest's Shadowform, a paladin's auras. Either Moonkin Form counts, Balance's or the other specs'. A rule for a form your character does not have now still keeps it, and shows its name.
 
 ## Buffs
 

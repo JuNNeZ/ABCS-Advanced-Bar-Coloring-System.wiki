@@ -4,7 +4,7 @@
 
 | Requirement | Details |
 |-------------|---------|
-| **Game version** | Retail 12.1 (Interface 120100, 120105) or Forever / Camelot 1.60.1 (Interface 16001) |
+| **Game version** | Retail 12.1 (Interface 120100, 120105 and 120107) or Forever / Camelot 1.60.1 (Interface 16001) |
 | **External addons** | None — all libraries are bundled |
 | **Optional** | AzeriteUI for Midnight (`AzeriteUI6`), AzeriteUI5 – JuNNeZ Edition (any theme), or AzeriteUI 5.x — if installed, the addon also colors their player and pet frames |
 
@@ -28,7 +28,7 @@
 World of Warcraft\_retail_\Interface\AddOns\AzUI_Color_Picker\
 ```
 
-For Forever beta, use `_classic_beta_\Interface\AddOns` instead. Keep both TOCs; the client selects the appropriate one. AzeriteUI must also support the chosen client: JuNNeZ Edition and AzeriteUI6 1.0.7 or later both run on Forever.
+For Forever, use `_forever_\Interface\AddOns`. Keep both TOCs so the client can select the appropriate one. AzeriteUI5 – JuNNeZ Edition and AzeriteUI6 1.0.7 or later both run on Forever.
 
 The final structure inside the folder should look like this:
 

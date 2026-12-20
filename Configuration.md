@@ -63,8 +63,8 @@ Shows every effect as its static color, everywhere, without changing which effec
 How often a moving effect repaints the bars.
 
 ### Colour by Health
-**Type:** Toggle, with a **Low Health Colour**
-Your health bar runs from your color when you are full to the low-health color when you are nearly dead. Midnight hides health values from addons, so the game works the color out with a color curve; effects do not apply to it. Rules and pet colors still come first. Hidden on clients without color curves.
+**Type:** Toggle, with **Low Health Colour** and an optional **Middle health colour**
+Your health bar runs from your color when you are full to the low-health color when you are nearly dead. Midnight hides health values from addons, so the game works the color out with a color curve; effects do not apply to it. Rules and pet colors still come first. Enable **Add a middle health colour** to place a third color at a percentage you choose. The middle color also applies to rules using **By health**. These options require color curves.
 
 ---
 
@@ -75,7 +75,7 @@ A rule shows its color and effect while its condition is true. Rules come before
 - **Add Rule** adds one at the bottom of the list.
 - **On**, **When** (In combat, Mounted, Resting, Stealthed, Dead or a ghost, Specialization, In an instance), the **Specialization** or **Instance** it needs, **Colour**, **Effect** and **Show On** (Health bar, Pet frame, or both).
 - **Move Up** / **Move Down** change which rule wins; **Delete** asks first.
-- A rule's heading says *showing now* while it is on screen.
+- Hover the status dot on a Studio rule to see which bars it wins, which rule has priority on other bars, or whether the rule is waiting for game data.
 
 ---
 
@@ -87,7 +87,10 @@ Blizzard's pet frame gets the same color as AzeriteUI's pet frame. Switching it 
 
 ### Power Bar
 **Type:** Dropdown
-**Leave it alone**, **Match my health bar** (your color, rules and pet colors), or **Its own colour** with its own **Power Bar Colour** and **Power Bar Effect**. Colors AzeriteUI's power bar and the one on Blizzard's player frame.
+Choose **Leave it alone**, **Match my health bar**, **Its own colour** or **By resource type**. In resource mode, select a type and set its color. The bar uses your active primary resource, so a druid can switch between different Mana, Rage and Energy colors with form changes. **Reset resource colour** returns the selected resource to its default color. Rules targeting the power bar take priority.
+
+### Cast Bar
+Choose **Match my health bar** or **Its own colour** to color your player cast bar, including Blizzard’s native bar and Midnight Simple Unit Frames. **Leave it alone** hands the bar back to its owner. A matching rule can still color the bar while it applies.
 
 ---
 

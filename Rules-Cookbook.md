@@ -2,7 +2,7 @@
 
 Rules show a colour and effect while something is true. Each recipe below says what to set on the **Rules** page of the ABCS window (`/ahui`, then Rules). Many are also in the **Add a ready-made rule…** list at the top of that page; they are added switched off, so press **Try** on the row to see the rule on your bars for five seconds, then switch it on.
 
-The first rule that matches wins for each bar, so put the rules you care about most at the top (drag a row by its handle).
+The first rule that matches wins for each bar, so put the rules you care about most at the top (drag a row by its handle). Hover a rule’s status dot to see the winning rule for each of its bars. The tooltip also tells you when you are previewing a rule or when it is waiting for game data.
 
 ## Reminders
 
@@ -71,6 +71,8 @@ The list shows what is on your stance bar: a druid's forms, a warrior's stances,
 | **A proc you watch** | Buff or debuff: its name or spell ID | your pick, Sweep | Power bar |
 
 Several spells, separated by commas, match when any one of them is on you. While the game hides aura data from addons, as in some combat, a buff rule waits.
+
+To include the Midnight drum buff in a Bloodlust rule, add `1243972` to its spell list. Thunderous Drums from The War Within uses `444257`.
 
 ## Low health
 

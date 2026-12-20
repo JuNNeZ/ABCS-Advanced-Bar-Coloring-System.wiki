@@ -8,10 +8,13 @@
 It lets you choose any color for your player health bar, optionally animate it with a rainbow or pulse effect, save colors as presets, and automatically show different colors based on your hunter pet. It works with every retail edition of AzeriteUI and with the default Blizzard player frame.
 
 ### Is it compatible with the current version of WoW?
-Yes. The addon targets Interface `120100` (Midnight, patch 12.1). Classic versions of WoW are **not** supported.
+ABCS supports Retail (Midnight 12.1) and WoW Forever (1.60.1). See [Installation](Installation) for client and TOC details.
+
+### Can I use ABCS in Talebound?
+Retail addons are disabled inside Talebound. ABCS is available on regular Midnight characters.
 
 ### Does it affect performance?
-The addon is intentionally lightweight. Animation work only happens while a rainbow or pulse is running (up to 30 updates per second). Otherwise the addon only reacts when something recolors your health bar, plus a tiny check every 2 seconds for AzeriteUI frames created after login.
+ABCS responds to game events and repaints while an effect animates. Animation updates default to 30 per second. It also checks periodically for frames that appear after login.
 
 ### Do I need AzeriteUI?
 No. AzeriteUI is an *optional* dependency. Without it, the addon colors the default Blizzard player frame.
@@ -23,7 +26,7 @@ All retail editions:
 - **AzeriteUI 5.x** — player, alternate player and pet frames
 
 ### Does it work with other unit frame addons?
-No. ElvUI, oUF layouts, ShadowedUnitFrames and similar addons manage their own colors and are not colored by this addon.
+Yes. ABCS supports ElvUI, Shadowed Unit Frames, Unhalted Unit Frames, Z-Perl, PitBull 4 and layouts on the shared oUF. See [Supported Frames](Supported-Frames) for which bars ABCS can color in each addon.
 
 ---
 
@@ -39,10 +42,12 @@ On macOS:
 /Applications/World of Warcraft/_retail_/Interface/AddOns/
 ```
 
+For Forever, use `_forever_` in place of `_retail_`.
+
 ### The addon isn't showing up in my AddOns list.
 - Make sure the folder is named exactly `AzUI_Color_Picker` (underscores, no spaces).
-- The `.toc` file must be directly inside that folder, not in a subfolder.
-- Ensure you are on the **Retail** version of WoW, not Classic.
+- Both `.toc` files belong directly inside that folder.
+- Make sure you installed into the AddOns folder for the client you are launching, Retail or Forever.
 
 ### The minimap icon isn't visible.
 The icon may be hidden. Open the options panel with `/ahui` (or from the AddOn Compartment next to the minimap) and make sure **Show Minimap Icon** is enabled.
@@ -57,7 +62,10 @@ If you use a minimap addon like SexyMap, it may be repositioning or hiding the i
 The addon hooks the health bar and puts your color back in the same frame whenever something else recolors it. If it still reverts, enable **Enable Debug** in the options panel, `/reload`, and check the chat for which frames the addon found. Report the issue on the [GitHub issue tracker](https://github.com/JuNNeZ/ABCS-Advanced-Bar-Coloring-System/issues).
 
 ### The color doesn't apply to my AzeriteUI health bar.
-Make sure you are running one of the supported AzeriteUI editions and that it loaded correctly. Frames are picked up automatically within about 2 seconds, including frames AzeriteUI enables later. With debug enabled, the chat shows `Colouring AzeriteUI frame …` when a frame is found.
+Make sure you are running one of the supported AzeriteUI editions and that it loaded correctly. Type `/abcs check` to see which frames ABCS found and what is currently deciding the bar’s color.
+
+### How do I use my class color on the AzeriteUI Legacy player bar?
+Open `/abcs`, go to **Health Bar**, and click **Class Colour** to set your class’s color as the base color.
 
 ### Can I run rainbow and pulse at the same time?
 Your own color has one effect at a time. Rules, pets and the power bar each have their own, so a combat rule can pulse while your own color breathes.

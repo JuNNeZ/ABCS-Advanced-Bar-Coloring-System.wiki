@@ -7,11 +7,12 @@ ABCS colours your own bars in these addons. Frames that appear after login are f
 | AzeriteUI (5.x, JuNNeZ Edition, AzeriteUI6) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ElvUI | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Unhalted Unit Frames | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Midnight Simple Unit Frames | ✔ | ✔ | ✔ | ✔ | – | – |
 | Shadowed Unit Frames | ✔ | ✔ | ✔ | ✔ | – | ✔ |
 | Any layout on the shared oUF | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Z-Perl | ✔ | ✔ | ✔ | – | – | – |
 | PitBull 4 | ✔ | ✔ | ✔ | – (it colours its own by the cast) | – | – |
-| Blizzard's player and pet frames | ✔ | ✔ | ✔ | – | – | – |
+| Blizzard's player and pet frames | ✔ | ✔ | ✔ | ✔ | – | – |
 | Blizzard's personal resource display | ✔ | – | ✔ | – | – | – |
 
 The power bar, cast bar, class resources, overlays and personal resource display are switched on under **More Bars**. A rule set to show on the power bar, the cast bar or the class resources takes them while it shows, even when they are otherwise left alone.

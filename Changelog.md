@@ -5,6 +5,16 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ---
 
+## [7.2.0] – 2026-12-20
+
+- **Blizzard player cast bar:** colour it through More Bars, with Blizzard's feedback for failed, uninterruptible and empowered casts.
+- **Midnight Simple Unit Frames:** added support for player health, power and cast bars and pet health.
+- **Rule status:** hover the dot to see which bars a rule wins, which rule has priority and when the game hides a condition.
+- **More colour controls:** pick a third health-gradient colour at a percentage you choose and set a colour for each primary resource.
+- **Retail 12.1.7:** updated the TOC and added Void-touched Drums and Thunderous Drums to the buff lookup. WoW Forever 1.60.1 is included in the same download.
+
+---
+
 ## [7.1.0] – 2026-11-07
 
 ### Added
